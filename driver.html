@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driver | Safar Saathi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>Safar Saathi</h2>
+    <a href="index.html">Home</a>
+</nav>
+
+<div class="container" id="driverDashboard">
+
+    <h2 id="driverWelcome">Welcome to Driver Portal</h2>
+    <p>Manage your buses, view passenger bookings and respond to route alerts.</p>
+
+    <div class="form-box">
+        <h2>Add Your Bus</h2>
+
+        <label for="busName">Bus Name</label>
+        <input id="busName" placeholder="Bus name">
+
+        <label for="busType">Bus Type</label>
+        <select id="busType">
+            <option value="Local">Local</option>
+            <option value="Intercity">Intercity</option>
+        </select>
+
+        <label for="busStops">Bus Stops</label>
+        <input id="busStops" placeholder="Gulshan-e-Iqbal, NIPA, Saddar">
+
+        <label for="busTime">Departure Time</label>
+        <input id="busTime" type="time">
+
+        <label for="busFare">Ticket Fare</label>
+        <input id="busFare" type="number" placeholder="Ticket fare">
+
+        <label for="busCapacity">Total Seats</label>
+        <input id="busCapacity" type="number" placeholder="Total seats">
+
+        <button class="btn" onclick="addBus()">Add Bus</button>
+    </div>
+
+    <div class="form-box">
+        <h2>My Buses</h2>
+        <div id="myBuses"></div>
+    </div>
+
+    <div class="form-box">
+        <h2>Passenger Bookings</h2>
+        <div id="driverBookings"></div>
+    </div>
+
+    <div class="form-box">
+        <h2>Admin Route Alerts</h2>
+        <div id="driverAlerts">
+            No new route alerts.
+        </div>
+    </div>
+
+</div>
+
+<script type="module" src="busOwner.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin | Safar Saathi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <h2>Safar Saathi Admin</h2>
+    <a href="index.html">Home</a>
+    <button class="btn" id="logoutButton"
+        onclick="adminLogout()" hidden>Logout</button>
+</nav>
+
+<!-- ADMIN LOGIN -->
+<div class="form-box" id="adminLogin">
+
+    <h2>Admin Login</h2>
+
+    <p>Authorized administrators only.</p>
+
+    <label for="adminEmail">Admin Email</label>
+    <input type="email" id="adminEmail"
+        placeholder="Enter admin email">
+
+    <label for="adminPassword">Password</label>
+    <input type="password" id="adminPassword"
+        placeholder="Enter password">
+
+    <button class="btn" onclick="adminLoginUser()">
+        Login
+    </button>
+
+</div>
+
+<!-- ADMIN DASHBOARD -->
+<div class="container" id="adminDashboard" hidden>
+
+    <h1>Transportation Analytics</h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Total Buses</h3>
+            <h2 id="totalBuses">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Total Bookings</h3>
+            <h2 id="totalBookings">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Active Passengers</h3>
+            <h2 id="totalPassengers">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>High Demand Routes</h3>
+            <h2 id="highDemandRoutes">0</h2>
+        </div>
+
+    </div>
+
+    <!-- BUS ANALYTICS -->
+    <div class="form-box">
+        <h2>Bus Demand Analysis</h2>
+        <div id="analytics"></div>
+    </div>
+
+    <!-- ROUTE ALERTS -->
+    <div class="form-box">
+        <h2>Route Demand Alerts</h2>
+        <p>
+            Send a request to drivers when passenger demand
+            is high on a particular route.
+        </p>
+        <div id="adminAlerts"></div>
+    </div>
+
+    <!-- ALL BOOKINGS -->
+    <div class="form-box">
+        <h2>All Passenger Bookings</h2>
+        <div id="allBookings"></div>
+    </div>
+
+</div>
+
+<script type="module" src="admin.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passenger | Safar Saathi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>Safar Saathi</h2>
+        <span>Guest Passenger</span>
+    </nav>
+
+    <div class="container" id="dashboard">
+
+        <h2>Welcome to Safar Saathi!</h2>
+        <p>Find your bus and book your journey without creating an account.</p>
+
+        <!-- DASHBOARD STATISTICS -->
+        <div class="dashboard-stats">
+
+            <div class="stat-card">
+                <h3>My Bookings</h3>
+                <h2 id="totalMyBookings">0</h2>
+                <p>Your confirmed bookings</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Route Passengers</h3>
+                <h2 id="totalRoutePassengers">0</h2>
+                <p>Passengers on matching routes</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Available Seats</h3>
+                <h2 id="totalAvailableSeats">0</h2>
+                <p>On matching buses</p>
+            </div>
+
+        </div>
+
+        <!-- ROUTE DEMAND -->
+        <div class="form-box">
+            <h2>Route Demand & Occupancy</h2>
+            <div id="routeDemand">
+                Search a route to see demand information.
+            </div>
+        </div>
+
+        <!-- NOTIFICATIONS -->
+        <div class="form-box">
+            <h2>Smart Notifications</h2>
+            <div id="passengerNotifications">
+                No new notifications.
+            </div>
+        </div>
+
+        <!-- BUS SEARCH -->
+        <div class="form-box">
+
+            <h2>Search Your Journey</h2>
+
+            <label for="type">Journey Type</label>
+            <select id="type">
+                <option value="Local">Local Bus</option>
+                <option value="Intercity">Intercity Bus</option>
+                <option value="All">All Buses</option>
+            </select>
+
+            <label for="from">From</label>
+            <input
+                id="from"
+                type="text"
+                value="Gulshan-e-Iqbal"
+                placeholder="Starting location"
+            >
+
+            <label for="to">To</label>
+            <input
+                id="to"
+                type="text"
+                value="Saddar"
+                placeholder="Destination"
+            >
+
+            <label for="time">Departure Time</label>
+            <input id="time" type="time" value="10:00">
+
+            <button class="btn" type="button" onclick="searchBuses()">
+                Search Buses
+            </button>
+
+        </div>
+
+        <!-- SEARCH RESULTS -->
+        <div id="results"></div>
+
+        <!-- SEAT SELECTION AND GUEST DETAILS -->
+        <div class="form-box" id="seatBox" hidden>
+
+            <h2>Complete Your Booking</h2>
+
+            <h3>Select Your Seat</h3>
+
+            <div id="seatGrid" class="seats"></div>
+
+            <p id="selectedSeat">No seat selected</p>
+
+            <hr>
+
+            <h3>Passenger Details</h3>
+
+            <label for="guestName">Full Name</label>
+            <input
+                type="text"
+                id="guestName"
+                placeholder="Enter your full name"
+            >
+
+            <label for="guestPhone">Phone Number</label>
+            <input
+                type="tel"
+                id="guestPhone"
+                placeholder="03XXXXXXXXX"
+            >
+
+            <button class="btn" type="button" onclick="payAndBook()">
+                Confirm Demo Payment & Book
+            </button>
+
+        </div>
+
+        <!-- BOOKING HISTORY -->
+        <div class="container" id="myBookings">
+            <h2>My Bookings</h2>
+            <p>Your bookings will appear here.</p>
+        </div>
+
+    </div>
+
+    <script type="module" src="passenger.js"></script>
+
+</body>
+</html>
